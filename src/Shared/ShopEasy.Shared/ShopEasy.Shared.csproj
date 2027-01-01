@@ -16,10 +16,10 @@
     <PackageReference Include="Microsoft.Extensions.Caching.Abstractions" Version="8.0.0" />
     <PackageReference Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="8.0.33" />
     <PackageReference Include="StackExchange.Redis" Version="2.13.23" />
-	  <PackageReference Include="Serilog.Sinks.Seq" Version="9.1.0" />
-	  <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1" />
+	  <PackageReference Include="Serilog.Sinks.Seq" Version="9.2.0" />
+	  <PackageReference Include="Serilog.Sinks.Console" Version="6.1.2" />
 	  <!-- one JSON object per line for the console (Logging:ConsoleFormat=json) -->
-	  <PackageReference Include="Serilog.Formatting.Compact" Version="3.0.0" />
+	  <PackageReference Include="Serilog.Formatting.Compact" Version="3.1.0" />
 	  <!-- the tracing setup every service shares (Telemetry/Tracing.cs); same version as the services' own references -->
 	  <PackageReference Include="OpenTelemetry.Extensions.Hosting" Version="1.20.1" />
 	  <PackageReference Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.20.1" />
